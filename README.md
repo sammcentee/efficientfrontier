@@ -44,6 +44,8 @@ Every fit is tested on later prices that it did not see. A regression of those r
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/verdict-dark.png">
     <img src="docs/images/verdict-light.png" width="880" alt="The verdict section: out of sample, the method shows no reliable alpha, with the alpha table.">
   </picture>
+  <br>
+  <sub>Screenshots show the built-in synthetic demo, not market data.</sub>
 </p>
 
 > **What the data says.** In a five-year study of 502 S&P 500 and Nasdaq-100 stocks, through 13 November 2026, the chosen weights beat equal-weight stocks by 42.4 points a year on the dates that chose them. On the dates that followed, they trailed by 0.4 points. Alpha against equal weights: −2.0% a year, with a t-statistic of −0.16. Past winners did not stay ahead: the rank correlation of past and later stock returns averaged 0.04.
