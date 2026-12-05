@@ -1,6 +1,6 @@
 [package]
 name = "portfolio-lab"
-version = "2.0.0"
+version = "2.1.0"
 edition = "2024"
 rust-version = "1.90"
 description = "Portfolio Lab: the desktop app of the efficient frontier study"
